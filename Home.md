@@ -1,1 +1,1 @@
-Welcome to the ActStatter wiki!
+Read the [help article](Help).
