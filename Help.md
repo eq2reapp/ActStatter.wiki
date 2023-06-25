@@ -1,7 +1,7 @@
 # ACT Statter Plugin Help
 
 ## Setup
-1. Click the new `Statter` tab inside the `Plugins` tab
+1. Click the `Statter` tab inside the `Plugins` tab
 2. Add a couple of stats to start (eg. Fervor, Potency) by clicking the `+` button and selecting the desired stat (the game supports up to 15)
 
 ![image](https://github.com/eq2reapp/ActStatter/assets/93482228/7154fc89-a1df-49bd-bf49-976d6bcb1921)
