@@ -1,7 +1,7 @@
 # ACT Statter Plugin Help
 
 ## Setup
-If you're a DarqUI patreon, this plugin can work with some extra data from the UI. Please refer to the Setup with DarqUI section (below). 
+If you're a DarqUI patreon, this plugin can work with some extra data from the UI. Please refer to the [Setup with DarqUI](Help#setup-with-darqui) section (below). 
 
 Otherwise, there's still a lot you can do!
 
@@ -30,3 +30,4 @@ Otherwise, there's still a lot you can do!
 7. You can also graph your Encounter DPS or HPS if desired, and change the smoothness/peakiness of the graph to better see spikes and overall trends.
 
 ## Setup with DarqUI
+Coming soon...
