@@ -30,4 +30,18 @@ Otherwise, there's still a lot you can do!
 7. You can also graph your Encounter DPS or HPS if desired, and change the smoothness/peakiness of the graph to better see spikes and overall trends.
 
 ## Setup with DarqUI
-Coming soon...
+
+_At the time this guide was written, the Stat Monitor feature to log stats to a chat channel is a DarqUI Patreon only feature._
+
+1. You may want to create a new chat channel dedicated to logging the stats (they can be quite spammy!), especially if you will be sharing the channel with friends to compare stats. Then you can hide that channel in a chat tab you don't have to look at :)
+2. Open the in-game DarqUI Stat Monitor configuration window, and setup a number of stats
+3. For each stat, ensure that the `Log stat` checkbox is checked, and the `Channel` is where you want that output
+
+![image](https://github.com/eq2reapp/ActStatter/assets/93482228/8901b49c-a67b-4625-9769-edd38064802a)
+
+### Usage with DarqUI
+That's it! You should now be able to open the encounter stats window, as above, and all of your in-game configured stats should show up.
+
+Also, if you have friends logging into the same chat channel, their stats should also show up (if they're using the DarqUI setup)! You may highlight multiple players in the left-side list now, and select the same stat to compare in the graph.
+
+![image](https://github.com/eq2reapp/ActStatter/assets/93482228/c7cd165f-334b-4dac-a020-37283cd0736c)
