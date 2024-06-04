@@ -31,7 +31,7 @@ Otherwise, there's still a lot you can do!
 
 ## Setup with DarqUI
 
-_At the time this guide was written, the Stat Monitor feature to log stats to a chat channel is a DarqUI Patreon only feature._
+~~_At the time this guide was written, the Stat Monitor feature to log stats to a chat channel is a DarqUI Patreon only feature._~~
 
 1. You may want to create a new chat channel dedicated to logging the stats (they can be quite spammy!), especially if you will be sharing the channel with friends to compare stats. Then you can hide that channel in a chat tab you don't have to look at :)
 2. Open the in-game DarqUI Stat Monitor configuration window, and setup a number of stats
